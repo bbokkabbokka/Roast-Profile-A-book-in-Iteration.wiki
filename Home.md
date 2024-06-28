@@ -1,0 +1,13 @@
+A book offering a method of reducing the dependency of an audible first crack to account for new fermentation processes that are utilized at the farm level. A manual for the budding roaster to have a roadmap in the mysterious and uncertain outliers in roasting.
+The goal of the system that is being developed is to minimize the dependency for the first crack marker;  Or greatly reduce the dependence of an audible first crack in order to account for new fermentation processes that are utilized at the farm level.
+
+This book is founded on a hypothesis that **there is breakdown of cellular walls during fermentation making the audible 1st crack of a coffee sometimes indiscernible.** 
+
+**RISK WITH TRADITIONAL USE OF FIRST CRACK**
+There always will be a dynamic variable that threatens consistency when using first crack to define development requirements. For many I find that first crack is one of the main pillars of the profile which is often tied to development time and temperature/RoR, since first crack is a subjective marker there is no reliability when it comes to multiple roasters roasting on the same profile. Color and %Loss are markers that I strongly believe can be used to account for profile changes, but there will always be an uncertainty of first crack being the lead decider of marking development in your profile. Extending the scope of what we define as development will also help with understanding the roasting activity of defects in coffee. 
+
+Certainly these issues would not exist to the coffees that we have all grown accustomed to and have a steady and notable first crack. This is a new method that would also work with existing coffees and processes but with a new approach that brings First Crack as a background component to not necessarily base our decision for development but to reduce its function to a data point tied with moisture content and density. This allows us to observe and find further correlations about the characteristics of the coffee in relation to variables helping make data driven decisions for manipulations surrounding the first crack rather than have first crack dictate the nuanced phase of development. 
+
+**Please join me in my iterative process of writing a book.** 
+
+If these ideas resonate with you and want to contribute to this book, I want to talk! I'd like to create an open sourced roasting manual where experienced roasters that are scientifically minded would come to help refine the experiment process with me and bring more consistency with the processes of home coffee roasters and industry career roasters. 
